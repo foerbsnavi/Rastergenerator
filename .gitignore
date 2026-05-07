@@ -1,0 +1,13 @@
+# Interne Funktionsübersicht
+raster_funktionen.txt
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
